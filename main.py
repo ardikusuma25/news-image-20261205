@@ -114,12 +114,17 @@ def stage_picture() -> int:
     os.makedirs(os.path.dirname(destination) or ".", exist_ok=True)
     shutil.copyfile(staged_picture(), destination)
 
-    # Warn about the copy, because that is the file the grader receives.
+    # The copy is the file the grader receives: warn about it, and fail
+    # loudly when it would trip a size limit, so a bad picture is never
+    # staged silently.
     issues = complaints(destination)
     for issue in issues:
         print(f"warning: {issue}", file=sys.stderr)
     print(f"staged {destination}")
     inspect_picture(destination)
+    if issues:
+        print("error: the staged picture trips a size limit", file=sys.stderr)
+        return 1
     return 0
 
 
