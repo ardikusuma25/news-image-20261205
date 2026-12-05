@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Entry point for make.fun "news-image-20261205".
 
-The front page itself -- "The World in One Day", 5 December 2026 -- is already
-drawn and sits next to this file as entry.png. This program does not redraw
+The front page itself -- "The World in One Day", 5 December 2026, in its
+illustrated revision (drawn lead, four drawn panels, 32 dated stories) --
+is already drawn and sits next to this file as entry.png. This program does not redraw
 it: the grader's container has no Pillow and no network, and the same picture
 on disk is what makes two runs byte-for-byte identical. So all this does is
 stage that picture where the grader looks, then say out loud if it would trip
