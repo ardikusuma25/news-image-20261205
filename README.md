@@ -6,8 +6,10 @@
 
 "THE WORLD IN ONE DAY" — a one-page newspaper for Saturday, 5 December 2026,
 drawn deterministically with Pillow: an F-16 down near the Strait of Hormuz
-leads, with Bolton's sentencing, the rising Papua riot toll and the CIA/FBI
-breach in the columns, and the day's other news on the red ribbon.
+leads with a drawn scene, and the page carries 42 dated stories from 30
+regions — a 30-story grid with a report count on every story, the day in
+numbers, five more lines, a wire column, and a box naming what was left
+out on purpose and why.
 
 ## Run
 
