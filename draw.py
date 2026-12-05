@@ -87,7 +87,7 @@ GRID = [
      "Explosion at the closed weapons city; no leak reported", "3 reports"),
     ("UKRAINE", "Missile hits Kyiv mall; power cuts all day",
      "Four dead, 12 hurt at Oasis centre; blackouts follow", "3 reports"),
-    ("EUROPE", "EU and NATO urge Moscow: set a talks date",
+    ("EUROPE", "EU, NATO urge Moscow: set talks date",
      "Allies say they are aligned and ready to negotiate", "joint statement"),
     ("EUROPE", "EU pays Kyiv EUR 1.79bn more",
      "Slice of the EUR 90bn loan; Paris targets shadow fleet", "2 reports"),
@@ -139,7 +139,7 @@ GRID = [
      "Tokuryu gang boss behind deadly robberies", "1 report"),
     ("AUSTRALIA", "Sydney fire bans in 40C heat",
      "Extreme fire danger declared across the city", "1 report"),
-    ("AUSTRALIA", "Woolworths breach may hold 14m records",
+    ("AUSTRALIA", "Woolworths breach hits 14m records",
      "Database could cover 14 million Australians", "1 report"),
 ]
 
